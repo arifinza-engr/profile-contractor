@@ -1,34 +1,77 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
-}
+/* Custom App Styles */
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
-}
-
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
-}
-
+/* Remove default styles */
+.App-logo,
+.App-header,
 .App-link {
-    color: #61dafb;
+    display: none;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Smooth scroll for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for dark mode */
+.dark ::-webkit-scrollbar {
+    width: 10px;
+}
+
+.dark ::-webkit-scrollbar-track {
+    background: #0a0a0a;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 5px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+    background: #C5A059;
+}
+
+/* Light mode scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #C5A059;
+}
+
+/* Selection color */
+::selection {
+    background: #C5A059;
+    color: #021024;
+}
+
+/* Focus outline for accessibility */
+*:focus-visible {
+    outline: 2px solid #C5A059;
+    outline-offset: 2px;
+}
+
+/* Button transitions */
+button {
+    transition: all 0.2s ease;
+}
+
+/* Image loading placeholder */
+img {
+    background-color: hsl(var(--muted));
+}
+
+/* Ensure proper font rendering */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
