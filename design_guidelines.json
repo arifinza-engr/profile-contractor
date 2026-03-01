@@ -1,0 +1,173 @@
+{
+  "identity": {
+    "name": "Aurelius Prime Construction",
+    "tagline": "Engineering Excellence. Building the Future.",
+    "tone": "Premium, Industrial, Authoritative, Trustworthy, Precision",
+    "target_audience": "Enterprise clients, Government entities, Large corporations"
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Chivo, sans-serif",
+      "body": "Manrope, sans-serif"
+    },
+    "imports": [
+      "https://fonts.googleapis.com/css2?family=Chivo:wght@300;400;700;900&family=Manrope:wght@300;400;500;600;700&display=swap"
+    ],
+    "scale": {
+      "h1": "text-5xl md:text-7xl lg:text-8xl font-black tracking-tight leading-[0.9]",
+      "h2": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-bold tracking-tight",
+      "body": "text-base md:text-lg leading-relaxed text-muted-foreground",
+      "label": "text-xs font-bold uppercase tracking-widest text-accent"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#021024",
+      "secondary": "#C5A059",
+      "accent": "#C5A059",
+      "background_light": "#F8F9FA",
+      "background_dark": "#050505",
+      "surface_light": "#FFFFFF",
+      "surface_dark": "#0A0A0A",
+      "text_light": "#021024",
+      "text_dark": "#F8F9FA"
+    },
+    "tailwind_config": {
+      "colors": {
+        "navy": {
+          "DEFAULT": "#021024",
+          "50": "#ebf3ff",
+          "100": "#dce9ff",
+          "200": "#bde0fe",
+          "300": "#8ecae6",
+          "400": "#219ebc",
+          "500": "#023047",
+          "600": "#022538",
+          "700": "#021d2d",
+          "800": "#021024",
+          "900": "#010914"
+        },
+        "gold": {
+          "DEFAULT": "#C5A059",
+          "50": "#fbf8f1",
+          "100": "#f5eedd",
+          "200": "#eadabf",
+          "300": "#dec099",
+          "400": "#d2a673",
+          "500": "#c5a059",
+          "600": "#a68546",
+          "700": "#8c6e39",
+          "800": "#735933",
+          "900": "#5e492d"
+        }
+      }
+    }
+  },
+  "layout_strategy": {
+    "container": "container mx-auto px-4 md:px-8 max-w-7xl",
+    "spacing": {
+      "section_padding": "py-24 md:py-32",
+      "element_gap": "gap-8 md:gap-12"
+    },
+    "grid_system": {
+      "bento": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-6",
+      "cards": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+    }
+  },
+  "component_library": {
+    "hero_section": {
+      "path": "/app/frontend/src/components/landing/HeroSection.jsx",
+      "style": "Full viewport height. Dramatic text overlay. Background image with heavy dark gradient overlay (from navy-900/90 to transparent).",
+      "content": {
+        "headline": "Engineering Excellence. Building the Future.",
+        "subheadline": "Aurelius Prime delivers premium construction solutions for the world's most demanding projects.",
+        "cta_primary": "View Our Projects",
+        "cta_secondary": "Contact Us"
+      },
+      "image_url": "https://images.unsplash.com/photo-1763209230598-3efb61fc36bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBnbGFzcyUyMHNreXNjcmFwZXIlMjBjb25zdHJ1Y3Rpb24lMjBibHVlJTIwc2t5fGVufDB8fHx8MTc3MjQwMDA4MXww&ixlib=rb-4.1.0&q=85"
+    },
+    "about_section": {
+      "path": "/app/frontend/src/components/landing/AboutSection.jsx",
+      "style": "Split layout. Left: Typography heavy mission statement. Right: Image with overlapping stats card.",
+      "metrics": [
+        { "label": "Years Experience", "value": "25+" },
+        { "label": "Projects Completed", "value": "500+" },
+        { "label": "States Covered", "value": "15" }
+      ],
+      "image_url": "https://images.unsplash.com/photo-1770822662831-c361f15790ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxjaXZpbCUyMGVuZ2luZWVyJTIwYXJjaGl0ZWN0JTIwcmV2aWV3aW5nJTIwYmx1ZXByaW50cyUyMGNvbnN0cnVjdGlvbiUyMHNpdGV8ZW58MHx8fHwxNzcyNDAwMDgyfDA&ixlib=rb-4.1.0&q=85"
+    },
+    "services_section": {
+      "path": "/app/frontend/src/components/landing/ServicesSection.jsx",
+      "style": "Grid of cards. Hover state: Card scales up slightly, border turns gold. Minimalist icons.",
+      "services": [
+        { "title": "Commercial Construction", "desc": "High-rise offices, retail complexes, and mixed-use developments." },
+        { "title": "Industrial Facilities", "desc": "Warehouses, factories, and distribution centers built for efficiency." },
+        { "title": "Infrastructure", "desc": "Bridges, roads, and public works that connect communities." },
+        { "title": "Renovation & Retrofit", "desc": "Modernizing existing structures for sustainability and performance." }
+      ]
+    },
+    "featured_projects": {
+      "path": "/app/frontend/src/components/landing/FeaturedProjects.jsx",
+      "style": "Bento Grid Layout. Asymmetric. Mix of tall and wide project cards. Image hover: Zoom effect.",
+      "projects": [
+        { 
+          "title": "Vertex Tower", 
+          "category": "Commercial", 
+          "image": "https://images.unsplash.com/photo-1761300560842-a0a5564d7d7a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBnbGFzcyUyMHNreXNjcmFwZXIlMjBjb25zdHJ1Y3Rpb24lMjBibHVlJTIwc2t5fGVufDB8fHx8MTc3MjQwMDA4MXww&ixlib=rb-4.1.0&q=85",
+          "size": "col-span-1 md:col-span-2 row-span-2" 
+        },
+        { 
+          "title": "Eco-Hub Logistics", 
+          "category": "Industrial", 
+          "image": "https://images.unsplash.com/photo-1759552327001-db3c322ca1ae?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwzfHxpbmR1c3RyaWFsJTIwY29uc3RydWN0aW9uJTIwc2l0ZSUyMHN1bnNldCUyMHNpbGhvdWV0dGV8ZW58MHx8fHwxNzcyNDAwMDgyfDA&ixlib=rb-4.1.0&q=85",
+          "size": "col-span-1 row-span-1" 
+        },
+        { 
+          "title": "Skyline Bridge", 
+          "category": "Infrastructure", 
+          "image": "https://images.unsplash.com/photo-1763405739542-02991ab5416c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwY29uc3RydWN0aW9uJTIwc2l0ZSUyMHN1bnNldCUyMHNpbGhvdWV0dGV8ZW58MHx8fHwxNzcyNDAwMDgyfDA&ixlib=rb-4.1.0&q=85",
+          "size": "col-span-1 row-span-1" 
+        },
+         { 
+          "title": "Nexus HQ", 
+          "category": "Commercial", 
+          "image": "https://images.unsplash.com/photo-1760259205457-259439e19b39?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBnbGFzcyUyMHNreXNjcmFwZXIlMjBjb25zdHJ1Y3Rpb24lMjBibHVlJTIwc2t5fGVufDB8fHx8MTc3MjQwMDA4MXww&ixlib=rb-4.1.0&q=85",
+          "size": "col-span-1 row-span-1" 
+        }
+      ]
+    },
+    "testimonials": {
+      "path": "/app/frontend/src/components/landing/Testimonials.jsx",
+      "style": "Carousel using Shadcn Carousel component. Clean typography. Gold quote icon."
+    },
+    "contact_section": {
+      "path": "/app/frontend/src/components/landing/ContactSection.jsx",
+      "style": "Two column. Left: Contact info + Map image. Right: Form (Shadcn Form).",
+      "form_endpoint": "/api/contact"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1763209230598-3efb61fc36bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBnbGFzcyUyMHNreXNjcmFwZXIlMjBjb25zdHJ1Y3Rpb24lMjBibHVlJTIwc2t5fGVufDB8fHx8MTc3MjQwMDA4MXww&ixlib=rb-4.1.0&q=85",
+      "about_bg": "https://images.unsplash.com/photo-1770822662831-c361f15790ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxjaXZpbCUyMGVuZ2luZWVyJTIwYXJjaGl0ZWN0JTIwcmV2aWV3aW5nJTIwYmx1ZXByaW50cyUyMGNvbnN0cnVjdGlvbiUyMHNpdGV8ZW58MHx8fHwxNzcyNDAwMDgyfDA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "universal_guidelines": [
+    "Use 2-3x more spacing than typical designs. 'p-24' or 'py-32' for section padding.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts. Use asymmetry.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for sticky nav.",
+    "Use 'sonner' for toasts.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "All interactive elements MUST include data-testid attribute."
+  ],
+  "instructions_to_main_agent": [
+    "1. Setup Tailwind config with new colors and fonts immediately.",
+    "2. Create the Navbar with Dark/Light toggle and Glassmorphism.",
+    "3. Build sections sequentially as independent components.",
+    "4. Ensure the Contact Form connects to the FastAPI backend structure (mocked if needed).",
+    "5. Use the specific image URLs provided in the JSON.",
+    "6. STRICTLY follow the layout strategies defined (Bento for projects, Split for About)."
+  ]
+}
