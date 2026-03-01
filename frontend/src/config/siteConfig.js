@@ -1,0 +1,151 @@
+// Centralized configuration for easy updates
+export const siteConfig = {
+  company: {
+    name: "Aurelius Prime Construction",
+    tagline: "Engineering Excellence. Building the Future.",
+    description: "Aurelius Prime delivers premium construction solutions for the world's most demanding projects.",
+    foundedYear: 2000,
+  },
+  contact: {
+    address: "88 Financial District Tower, Jakarta, Indonesia",
+    phone: "+62 21 5555 8888",
+    email: "contact@aureliusprime.com",
+    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.2904441619386!2d106.82298731476882!3d-6.229728995490694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x5371bf0fdad786a2!2sJakarta%2C%20Indonesia!5e0!3m2!1sen!2sus!4v1635959562000!5m2!1sen!2sus",
+  },
+  social: {
+    linkedin: "https://linkedin.com/company/aurelius-prime",
+    instagram: "https://instagram.com/aureliusprime",
+    twitter: "https://twitter.com/aureliusprime",
+  },
+  metrics: [
+    { label: "Years Experience", value: "25+", suffix: "" },
+    { label: "Projects Completed", value: "500", suffix: "+" },
+    { label: "States Covered", value: "15", suffix: "" },
+    { label: "Expert Engineers", value: "200", suffix: "+" },
+  ],
+  services: [
+    {
+      id: "commercial",
+      title: "Commercial Construction",
+      description: "High-rise offices, retail complexes, and mixed-use developments built to the highest standards.",
+      icon: "Building2",
+    },
+    {
+      id: "industrial",
+      title: "Industrial Facilities",
+      description: "Warehouses, factories, and distribution centers engineered for maximum efficiency.",
+      icon: "Factory",
+    },
+    {
+      id: "infrastructure",
+      title: "Infrastructure",
+      description: "Bridges, highways, and public works that connect and empower communities.",
+      icon: "Landmark",
+    },
+    {
+      id: "renovation",
+      title: "Renovation & Retrofit",
+      description: "Modernizing existing structures for sustainability, safety, and peak performance.",
+      icon: "Hammer",
+    },
+  ],
+  projects: [
+    {
+      id: 1,
+      title: "Vertex Tower",
+      category: "Commercial",
+      location: "Jakarta, Indonesia",
+      image: "https://images.unsplash.com/photo-1761300560842-a0a5564d7d7a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBnbGFzcyUyMHNreXNjcmFwZXIlMjBjb25zdHJ1Y3Rpb24lMjBibHVlJTIwc2t5fGVufDB8fHx8MTc3MjQwMDA4MXww&ixlib=rb-4.1.0&q=85",
+      size: "col-span-1 md:col-span-2 row-span-2",
+    },
+    {
+      id: 2,
+      title: "Eco-Hub Logistics",
+      category: "Industrial",
+      location: "Surabaya, Indonesia",
+      image: "https://images.unsplash.com/photo-1759552327001-db3c322ca1ae?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwzfHxpbmR1c3RyaWFsJTIwY29uc3RydWN0aW9uJTIwc2l0ZSUyMHN1bnNldCUyMHNpbGhvdWV0dGV8ZW58MHx8fHwxNzcyNDAwMDgyfDA&ixlib=rb-4.1.0&q=85",
+      size: "col-span-1 row-span-1",
+    },
+    {
+      id: 3,
+      title: "Skyline Bridge",
+      category: "Infrastructure",
+      location: "Bandung, Indonesia",
+      image: "https://images.unsplash.com/photo-1763405739542-02991ab5416c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwY29uc3RydWN0aW9uJTIwc2l0ZSUyMHN1bnNldCUyMHNpbGhvdWV0dGV8ZW58MHx8fHwxNzcyNDAwMDgyfDA&ixlib=rb-4.1.0&q=85",
+      size: "col-span-1 row-span-1",
+    },
+    {
+      id: 4,
+      title: "Nexus HQ",
+      category: "Commercial",
+      location: "Jakarta, Indonesia",
+      image: "https://images.unsplash.com/photo-1760259205457-259439e19b39?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBnbGFzcyUyMHNreXNjcmFwZXIlMjBjb25zdHJ1Y3Rpb24lMjBibHVlJTIwc2t5fGVufDB8fHx8MTc3MjQwMDA4MXww&ixlib=rb-4.1.0&q=85",
+      size: "col-span-1 row-span-1",
+    },
+  ],
+  testimonials: [
+    {
+      id: 1,
+      name: "David Chen",
+      role: "CEO",
+      company: "Pacific Holdings",
+      content: "Aurelius Prime delivered our headquarters ahead of schedule and under budget. Their attention to detail and commitment to excellence is unmatched in the industry.",
+      avatar: "DC",
+    },
+    {
+      id: 2,
+      name: "Sarah Mitchell",
+      role: "Director of Operations",
+      company: "Global Logistics Corp",
+      content: "Working with Aurelius Prime on our distribution center was a seamless experience. Their engineering expertise and project management are world-class.",
+      avatar: "SM",
+    },
+    {
+      id: 3,
+      name: "Ahmad Rahman",
+      role: "Managing Director",
+      company: "Nusantara Development",
+      content: "The professionalism and technical capability of the Aurelius team exceeded our expectations. They transformed our vision into reality with precision.",
+      avatar: "AR",
+    },
+  ],
+  whyChooseUs: [
+    {
+      title: "Engineering Excellence",
+      description: "Our team of certified engineers brings decades of combined experience to every project.",
+      icon: "Award",
+    },
+    {
+      title: "Safety First",
+      description: "Zero-compromise safety standards with industry-leading protocols and training.",
+      icon: "Shield",
+    },
+    {
+      title: "On-Time Delivery",
+      description: "95% of our projects are completed on or ahead of schedule.",
+      icon: "Clock",
+    },
+    {
+      title: "Sustainable Practices",
+      description: "Green building certifications and environmentally responsible construction methods.",
+      icon: "Leaf",
+    },
+    {
+      title: "Transparent Communication",
+      description: "Real-time project updates and dedicated project managers for seamless coordination.",
+      icon: "MessageSquare",
+    },
+    {
+      title: "Quality Assurance",
+      description: "Rigorous quality control at every phase with comprehensive documentation.",
+      icon: "CheckCircle",
+    },
+  ],
+  navigation: [
+    { label: "About", href: "#about" },
+    { label: "Services", href: "#services" },
+    { label: "Projects", href: "#projects" },
+    { label: "Why Us", href: "#why-us" },
+    { label: "Contact", href: "#contact" },
+  ],
+};
